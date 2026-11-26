@@ -28,6 +28,7 @@ My projects range from Python libraries and Jupyter research notebooks to MCP se
 | --- | --- | --- |
 | **[Perseus MCP](https://github.com/tonyjurg/Perseus-mcp)** | MCP server for discovering and retrieving ancient Greek and Latin texts through Perseus and related services. | [Documentation](https://tonyjurg.github.io/Perseus-mcp/) · [PyPI](https://pypi.org/project/perseus-mcp/) |
 | **[Doc4TF](https://github.com/tonyjurg/Doc4TF)** | Generates Text-Fabric feature documentation from the actual dataset, including feature inventories and statistics. | [Documentation](https://tonyjurg.github.io/Doc4TF/) |
+| **[Doc4CF](https://github.com/tonyjurg/Doc4CF)** | Taking Doc4TF into the agentic age. Creating Text-Fabric documentation using Context-Fabric and your LLM of choice. | [Documentation](https://tonyjurg.github.io/Doc4CF/) |
 | **[Morphkit](https://github.com/tonyjurg/morphkit)** | Ancient Greek morphological analysis and tag comparison, connecting Morpheus output with Text-Fabric conventions. | [Documentation](https://tonyjurg.github.io/morphkit/) · [PyPI](https://pypi.org/project/morphkit/) |
 | **[N1904addons](https://github.com/tonyjurg/N1904addons)** | Additional morphological and analytical features for the N1904 Greek New Testament Text-Fabric dataset. | [Documentation](https://tonyjurg.github.io/N1904addons/) |
 | **[BHSaddons](https://github.com/tonyjurg/BHSaddons)** | Text-Fabric features supporting analysis of the Hebrew Bible and Torah portions. | [Documentation](https://tonyjurg.github.io/BHSaddons/) |
