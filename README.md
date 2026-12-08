@@ -48,6 +48,7 @@ My projects range from Python libraries and Jupyter research notebooks to MCP se
 | --- | --- |
 | **[SVG to STL Web](https://github.com/tonyjurg/svg2stl-web)** | Self-hosted conversion of SVG artwork into 3D-printable STL geometry. [Project site](https://tonyjurg.github.io/svg2stl-web/). |
 | **[Venta Protocol V2](https://github.com/tonyjurg/venta_protocol_v2_device)** | Python interface for controlling compatible Venta humidifiers on a local network. [PyPI](https://pypi.org/project/venta-protocol-v2-device/). |
+| **[Bijbel QR generator](https://github.com/tonyjurg/Bijbel_QR_generator/)** | A privacy-friendly, browser-based Bible QR code generator (Dutch). [Online tool](https://tonyjurg.github.io/Bijbel_QR_generator/). | 
 
 ## Working principles
 
