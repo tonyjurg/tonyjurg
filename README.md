@@ -40,6 +40,7 @@ My projects range from Python libraries and Jupyter research notebooks to MCP se
 | Project | What it does |
 | --- | --- |
 | **[Hakhel](https://github.com/tonyjurg/Hakhel)** | Research notebooks investigating the inclusion of children in Deuteronomy 31:10–13 across Hebrew, Greek, and reception-history sources. |
+| **[N1904 Passage Navigator](https://github.com/tonyjurg/N1904-Passage-Navigator)** | Interactive browser that lets you move through the Greek New Testament by following similarities between verses. [Try it online](https://tonyjurg.github.io/N1904-Passage-Navigator/). |
 | **[Parasha Gematria Browser](https://github.com/tonyjurg/parasha-gematria-browser)** | Interactive browser exploring numerical patterns in the 54 Torah portions. [Try it online](https://tonyjurg.github.io/parasha-gematria-browser/). |
 
 ### Applications and engineering
